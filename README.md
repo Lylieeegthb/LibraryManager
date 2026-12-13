@@ -13,6 +13,7 @@ Library Manager, first of all you have to input a book with a year, id,author an
 
 DIAGRAM
 <img width="1266" height="962" alt="image" src="https://github.com/user-attachments/assets/44a4e18a-b163-4e99-9628-35224751938d" />
+my first try on the diagram is shit but i used ai to improve my diagram sir to make it more formal and not dirty
 
 
 OUTPUT
